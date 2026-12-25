@@ -1,0 +1,181 @@
+[zh-cn]
+name = "Wallabag Reading Hub"
+auth = "Awa"
+descript = "Wallabag Reading Hub: Wallabag 的 TOS 认证网关、访问审计与 webhook 事件入口；把条目/标签/用户/登录事件归一化并转发 Notify Hub。"
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/wallabag-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[zh-hk]
+name = "Wallabag Reading Hub"
+auth = "Awa"
+descript = "Wallabag Reading Hub: Wallabag 的 TOS 认证网关、访问审计与 webhook 事件入口；把条目/标签/用户/登录事件归一化并转发 Notify Hub。"
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/wallabag-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[en-us]
+name = "Wallabag Reading Hub"
+auth = "Awa"
+descript = "Wallabag Reading Hub: TOS-authenticated gateway, access audit and webhook event bridge for Wallabag. Normalizes entry, tag, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/wallabag-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[fr-fr]
+name = "Wallabag Reading Hub"
+auth = "Awa"
+descript = "Wallabag Reading Hub: TOS-authenticated gateway, access audit and webhook event bridge for Wallabag. Normalizes entry, tag, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/wallabag-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[de-de]
+name = "Wallabag Reading Hub"
+auth = "Awa"
+descript = "Wallabag Reading Hub: TOS-authenticated gateway, access audit and webhook event bridge for Wallabag. Normalizes entry, tag, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/wallabag-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[it-it]
+name = "Wallabag Reading Hub"
+auth = "Awa"
+descript = "Wallabag Reading Hub: TOS-authenticated gateway, access audit and webhook event bridge for Wallabag. Normalizes entry, tag, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/wallabag-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[es-es]
+name = "Wallabag Reading Hub"
+auth = "Awa"
+descript = "Wallabag Reading Hub: TOS-authenticated gateway, access audit and webhook event bridge for Wallabag. Normalizes entry, tag, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/wallabag-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[hu-hu]
+name = "Wallabag Reading Hub"
+auth = "Awa"
+descript = "Wallabag Reading Hub: TOS-authenticated gateway, access audit and webhook event bridge for Wallabag. Normalizes entry, tag, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/wallabag-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[ja-jp]
+name = "Wallabag Reading Hub"
+auth = "Awa"
+descript = "Wallabag Reading Hub: Wallabag 的 TOS 认证网关、访问审计与 webhook 事件入口；把条目/标签/用户/登录事件归一化并转发 Notify Hub。"
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/wallabag-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[ko-kr]
+name = "Wallabag Reading Hub"
+auth = "Awa"
+descript = "Wallabag Reading Hub: Wallabag 的 TOS 认证网关、访问审计与 webhook 事件入口；把条目/标签/用户/登录事件归一化并转发 Notify Hub。"
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/wallabag-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[pl-pl]
+name = "Wallabag Reading Hub"
+auth = "Awa"
+descript = "Wallabag Reading Hub: TOS-authenticated gateway, access audit and webhook event bridge for Wallabag. Normalizes entry, tag, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/wallabag-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[ru-ru]
+name = "Wallabag Reading Hub"
+auth = "Awa"
+descript = "Wallabag Reading Hub: TOS-authenticated gateway, access audit and webhook event bridge for Wallabag. Normalizes entry, tag, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/wallabag-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[tr-tr]
+name = "Wallabag Reading Hub"
+auth = "Awa"
+descript = "Wallabag Reading Hub: TOS-authenticated gateway, access audit and webhook event bridge for Wallabag. Normalizes entry, tag, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/wallabag-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[pt-pt]
+name = "Wallabag Reading Hub"
+auth = "Awa"
+descript = "Wallabag Reading Hub: TOS-authenticated gateway, access audit and webhook event bridge for Wallabag. Normalizes entry, tag, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/wallabag-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[cs-cz]
+name = "Wallabag Reading Hub"
+auth = "Awa"
+descript = "Wallabag Reading Hub: TOS-authenticated gateway, access audit and webhook event bridge for Wallabag. Normalizes entry, tag, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/wallabag-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[da-dk]
+name = "Wallabag Reading Hub"
+auth = "Awa"
+descript = "Wallabag Reading Hub: TOS-authenticated gateway, access audit and webhook event bridge for Wallabag. Normalizes entry, tag, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/wallabag-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[nl-nl]
+name = "Wallabag Reading Hub"
+auth = "Awa"
+descript = "Wallabag Reading Hub: TOS-authenticated gateway, access audit and webhook event bridge for Wallabag. Normalizes entry, tag, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/wallabag-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[nb-no]
+name = "Wallabag Reading Hub"
+auth = "Awa"
+descript = "Wallabag Reading Hub: TOS-authenticated gateway, access audit and webhook event bridge for Wallabag. Normalizes entry, tag, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/wallabag-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[sv-se]
+name = "Wallabag Reading Hub"
+auth = "Awa"
+descript = "Wallabag Reading Hub: TOS-authenticated gateway, access audit and webhook event bridge for Wallabag. Normalizes entry, tag, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/wallabag-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[el-gr]
+name = "Wallabag Reading Hub"
+auth = "Awa"
+descript = "Wallabag Reading Hub: TOS-authenticated gateway, access audit and webhook event bridge for Wallabag. Normalizes entry, tag, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/wallabag-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[ro-ro]
+name = "Wallabag Reading Hub"
+auth = "Awa"
+descript = "Wallabag Reading Hub: TOS-authenticated gateway, access audit and webhook event bridge for Wallabag. Normalizes entry, tag, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/wallabag-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[th-th]
+name = "Wallabag Reading Hub"
+auth = "Awa"
+descript = "Wallabag Reading Hub: TOS-authenticated gateway, access audit and webhook event bridge for Wallabag. Normalizes entry, tag, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/wallabag-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[vi-vn]
+name = "Wallabag Reading Hub"
+auth = "Awa"
+descript = "Wallabag Reading Hub: TOS-authenticated gateway, access audit and webhook event bridge for Wallabag. Normalizes entry, tag, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/wallabag-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[id-id]
+name = "Wallabag Reading Hub"
+auth = "Awa"
+descript = "Wallabag Reading Hub: TOS-authenticated gateway, access audit and webhook event bridge for Wallabag. Normalizes entry, tag, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/wallabag-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[ar-sa]
+name = "Wallabag Reading Hub"
+auth = "Awa"
+descript = "Wallabag Reading Hub: TOS-authenticated gateway, access audit and webhook event bridge for Wallabag. Normalizes entry, tag, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/wallabag-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
+
+[he-il]
+name = "Wallabag Reading Hub"
+auth = "Awa"
+descript = "Wallabag Reading Hub: TOS-authenticated gateway, access audit and webhook event bridge for Wallabag. Normalizes entry, tag, user and login events for Notify Hub."
+release_note = ""
+important = "安装后需在配置页填写上游地址；webhook 地址为 /v2/proxy/wallabag-sso/api/webhook Privacy Policy: https://github.com/yv-meng/tos-privacy"
