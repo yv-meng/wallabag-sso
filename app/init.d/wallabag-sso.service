@@ -1,0 +1,22 @@
+[Unit]
+Description=Wallabag Reading Hub
+After=network.target
+
+[Service]
+Type=simple
+User=wallabag-sso
+Group=wallabag-sso
+ExecStart=/usr/local/wallabag-sso/bin/wallabag-sso
+Environment=DATA_DIR=/usr/local/wallabag-sso/data
+MemoryMax=256M
+CPUQuota=50%
+LimitNOFILE=65536
+LimitNPROC=128
+NoNewPrivileges=true
+ProtectSystem=strict
+ProtectHome=true
+ReadWritePaths=/usr/local/wallabag-sso/data /usr/local/wallabag-sso/logs /var/api -/tmp/api
+PrivateDevices=true
+
+[Install]
+WantedBy=multi-user.target
